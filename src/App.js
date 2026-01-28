@@ -1,23 +1,41 @@
-import logo from './logo.svg';
+import React, { useState, useEffect } from 'react';
 import './App.css';
 
+// Components
+import SidebarProfile from './components/SidebarProfile';
+import StatsCards from './components/StatsCards';
+import Skills from './components/Skills';
+import ProjectsGrid from './components/ProjectsGrid';
+import Experience from './components/Experience';
+
 function App() {
+  const [isLoaded, setIsLoaded] = useState(false);
+
+  useEffect(() => {
+    setIsLoaded(true);
+  }, []);
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className={`App dashboard-layout ${isLoaded ? 'loaded' : ''}`}>
+      {/* Floating Data Elements */}
+      <div className="floating-data-element data-dot-1"></div>
+      <div className="floating-data-element data-dot-2"></div>
+      <div className="floating-data-element data-dot-3"></div>
+      <div className="floating-data-element data-dot-4"></div>
+      
+      <div className="dashboard-container">
+        <SidebarProfile />
+        <main className="main-content">
+          <div className="content-header">
+            <h1>Data Analytics Portfolio</h1>
+            <p>Transforming healthcare through data-driven insights</p>
+          </div>
+          <StatsCards />
+          <Skills />
+          <ProjectsGrid />
+          <Experience />
+        </main>
+      </div>
     </div>
   );
 }
