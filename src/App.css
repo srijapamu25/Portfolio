@@ -262,6 +262,17 @@ body {
   width: 16px;
 }
 
+.contact-item a {
+  color: #9CA3AF;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact-item a:hover {
+  color: #22C55E;
+  text-decoration: underline;
+}
+
 .contact-btn {
   width: 100%;
   background: linear-gradient(135deg, #22C55E, #16A34A);

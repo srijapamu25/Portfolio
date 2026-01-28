@@ -37,7 +37,7 @@ const SidebarProfile = () => {
           </div>
           <div className="contact-item">
             <i className="fab fa-linkedin"></i>
-            <span>LinkedIn Profile</span>
+            <a href="https://www.linkedin.com/in/srija-pamu12" target="_blank" rel="noopener noreferrer">LinkedIn Profile</a>
           </div>
         </div>
         
